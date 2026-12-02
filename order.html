@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>สั่งซื้อสินค้า | Body Scent</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <nav class="site-nav">
+        <a href="index.html">หน้าแรก</a>
+        <a href="order.html" class="active">สั่งซื้อสินค้า</a>
+        <a href="admin.html">รายการสั่งซื้อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="order-section">
+      <div class="container">
+        <div class="section-header">
+          <h1>สั่งซื้อสินค้า</h1>
+          <p>กลิ่นหอมที่เข้ากับทุกจังหวะชีวิตของคุณ กรอกรายละเอียดด้านล่างเพื่อยืนยันคำสั่งซื้อ</p>
+        </div>
+
+        <form id="orderForm" class="order-form">
+          <div class="form-group">
+            <label for="customerName">ชื่อลูกค้า</label>
+            <input
+              type="text"
+              id="customerName"
+              name="customerName"
+              placeholder="กรอกชื่อ-นามสกุลของคุณ"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="contact">เบอร์โทร/Line</label>
+            <input
+              type="text"
+              id="contact"
+              name="contact"
+              placeholder="เช่น 08x-xxx-xxxx หรือ Line ID"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="items">รายการสินค้า</label>
+            <textarea
+              id="items"
+              name="items"
+              rows="4"
+              placeholder="ระบุสินค้า กลิ่น และจำนวนที่ต้องการ (เช่น Body Spray 100ml กลิ่น Fresh x 1, Roll-On กลิ่น Sweet x 1)"
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="total">จำนวนเงินรวม</label>
+            <input
+              type="text"
+              id="total"
+              name="total"
+              placeholder="ระบุยอดรวม (บาท)"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="note">หมายเหตุ</label>
+            <textarea
+              id="note"
+              name="note"
+              rows="3"
+              placeholder="รายละเอียดเพิ่มเติม เช่น ที่อยู่จัดส่ง หรือเวลาที่สะดวกรับสาย (ถ้ามี)"
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">ยืนยันสั่งซื้อ</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Body Scent. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

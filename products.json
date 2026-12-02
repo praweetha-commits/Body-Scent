@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fresh-spray-30",
+    "name": "Body Spray Fresh",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/fresh.jpg",
+    "description": "กลิ่นหอมสดชื่น โปร่งสะอาด ขนาดพกพาที่เติมความเฟรชให้คุณได้ทุกวัน"
+  },
+  {
+    "id": "fresh-spray-100",
+    "name": "Body Spray Fresh",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/fresh.jpg",
+    "description": "กลิ่นหอมสดชื่น โปร่งสบาย เติมพลังความเฟรชให้พร้อมเริ่มต้นวันใหม่"
+  },
+  {
+    "id": "sweet-spray-30",
+    "name": "Body Spray Sweet",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/sweet.jpg",
+    "description": "กลิ่นหวานละมุน อ่อนโยนและอบอุ่น ในขนาดพกพาสำหรับทุกวัน"
+  },
+  {
+    "id": "sweet-spray-100",
+    "name": "Body Spray Sweet",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/sweet.jpg",
+    "description": "กลิ่นหอมหวานละมุน เติมความอ่อนโยนและความสบายใจให้ทุกช่วงเวลา"
+  },
+  {
+    "id": "confident-spray-30",
+    "name": "Body Spray Confident",
+    "mood": "confident",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/confident.jpg",
+    "description": "กลิ่นหอมสะอาด สุขุม ขนาดพกพาที่ช่วยเติมความมั่นใจในทุกโอกาส"
+  },
+  {
+    "id": "confident-spray-100",
+    "name": "Body Spray Confident",
+    "mood": "confident",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/confident.jpg",
+    "description": "กลิ่นหอมสะอาดและสุขุม เสริมบุคลิกให้ดูดีอย่างมั่นใจ"
+  },
+  {
+    "id": "romance-spray-30",
+    "name": "Body Spray Romance",
+    "mood": "romance",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/romance.jpg",
+    "description": "กลิ่นหวานอบอุ่นน่าหลงใหล ในขนาดพกพาที่พร้อมเติมเสน่ห์ให้ทุกเวลา"
+  },
+  {
+    "id": "romance-spray-100",
+    "name": "Body Spray Romance",
+    "mood": "romance",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/romance.jpg",
+    "description": "กลิ่นหอมหวานมีเสน่ห์ อบอุ่นน่าจดจำสำหรับช่วงเวลาพิเศษ"
+  },
+  {
+    "id": "fresh-rollon",
+    "name": "Roll On Fresh",
+    "mood": "fresh",
+    "type": "rollon",
+    "size": "ตามขนาดบรรจุภัณฑ์",
+    "price": 149,
+    "image": "images/fresh.jpg",
+    "description": "โรลออนกลิ่นหอมสดชื่น สะอาดสบาย พกพาง่าย เติมความมั่นใจระหว่างวัน"
+  },
+  {
+    "id": "sweet-rollon",
+    "name": "Roll On Sweet",
+    "mood": "sweet",
+    "type": "rollon",
+    "size": "ตามขนาดบรรจุภัณฑ์",
+    "price": 149,
+    "image": "images/sweet.jpg",
+    "description": "โรลออนกลิ่นหวานละมุน อ่อนโยน เติมเสน่ห์หอมๆ ให้คุณในทุกวัน"
+  }
+]

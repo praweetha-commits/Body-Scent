@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>จัดการรายการสั่งซื้อ | Body Scent</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <nav class="site-nav">
+        <a href="index.html">หน้าแรก</a>
+        <a href="order.html">สั่งซื้อสินค้า</a>
+        <a href="admin.html" class="active">รายการสั่งซื้อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="admin-section">
+      <div class="container">
+        <div class="section-header">
+          <h1>รายการสั่งซื้อทั้งหมด</h1>
+          <p>ภาพรวมคำสั่งซื้อของลูกค้าแบรนด์ Body Scent</p>
+        </div>
+
+        <div class="table-wrapper">
+          <table id="ordersTable" class="orders-table">
+            <thead>
+              <tr>
+                <th>วันเวลา</th>
+                <th>ชื่อลูกค้า</th>
+                <th>เบอร์โทร/Line</th>
+                <th>รายการสินค้า</th>
+                <th>จำนวนเงินรวม</th>
+                <th>หมายเหตุ</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Body Scent. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
